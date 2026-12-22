@@ -1,63 +1,39 @@
-<div align="center">
+<h1 align="center">Hey <img src="https://raw.githubusercontent.com/SP-XD/SP-XD/refs/heads/main/images/Developer.gif" height="30px" width="30px"> I'm AYOUTA</h1>
 
-<img src="https://readme-typing-svg.demolab.com?font=Space+Mono&weight=600&size=22&pause=1100&color=C59BFF&center=true&vCenter=true&width=600&height=60&lines=Hi!+I'm+Brahimi+Aya+%F0%9F%91%8B;Computer+Science+Student+%F0%9F%92%BB;Learning+step+by+step+%F0%9F%8C%B1" alt="Hi, I'm Brahimi Aya, a Computer Science student" />
+<img src="https://i.pinimg.com/originals/42/b4/22/42b4229a9ec3145edaa895b2415dd720.gif" alt="Banner" width="100%" />
 
-<br/><br/>
+## 📌 About Me
+- 💡 <em>I'm a Computer Science student, learning step by step and building my skills.</em>
 
-<img src="https://github.com/user-attachments/assets/37c31f66-1a3b-43e7-940f-ce45a93d1426" alt="Coding girl" width="450" />
+## 📊 GitHub Stats & Trophies
+<p align="center">
+  <img src="https://streak-stats.demolab.com/?user=ayouta-21&theme=nightowl&hide_border=true" alt="GitHub streak" />
+</p>
+<p align="center">
+  <img src="https://www.gitskins.com/api/section/stats?username=ayouta-21&theme=github-dark&mode=dark" alt="GitHub stats" />
+</p>
+<p align="center">
+  <img height="280em" src="https://www.gitskins.com/api/section/heatmap?username=ayouta-21&theme=github-dark&mode=dark" alt="Activity graph" />
+</p>
 
-</div>
+## 🛠️ Languages & Tools I'm Exploring
 
----
+> ## Programming Languages
+<p align="center"><img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/python/python-original.svg" alt="Python" width="48" height="48" /> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/java/java-original.svg" alt="Java" width="48" height="48" /></p>
 
-## 01. whoami
+> ## Frontend
+<p align="center"><img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/react/react-original.svg" alt="React" width="48" height="48" /> <img src="https://cdn.worldvectorlogo.com/logos/nextjs-2.svg" alt="Next.js" width="48" height="48" /> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/html5/html5-original.svg" alt="HTML5" width="48" height="48" /> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/css3/css3-original.svg" alt="CSS3" width="48" height="48" /> <img src="https://www.vectorlogo.zone/logos/tailwindcss/tailwindcss-icon.svg" alt="Tailwind CSS" width="48" height="48" /> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/bootstrap/bootstrap-plain.svg" alt="Bootstrap" width="48" height="48" /></p>
 
-```typescript
-const aya = {
-  name: "Brahimi Aya",
-  role: "Computer Science Student",
-  currently: "learning step by step",
-  motto: "Start small, keep going."
-};
-```
+> ## Backend
+<p align="center"><img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/nodejs/nodejs-original.svg" alt="Node.js" width="48" height="48" /> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/express/express-original.svg" alt="Express.js" width="48" height="48" /></p>
 
----
+> ## Database
+<p align="center"><img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/mysql/mysql-original.svg" alt="MySQL" width="48" height="48" /> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/postgresql/postgresql-original.svg" alt="PostgreSQL" width="48" height="48" /> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/mongodb/mongodb-original.svg" alt="MongoDB" width="48" height="48" /> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/redis/redis-original.svg" alt="Redis" width="48" height="48" /> <img src="https://www.vectorlogo.zone/logos/sqlite/sqlite-icon.svg" alt="SQLite" width="48" height="48" /></p>
 
-## 02. learning list
+> ## DevOps & Cloud
+<p align="center"><img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/docker/docker-original.svg" alt="Docker" width="48" height="48" /> <img src="https://www.vectorlogo.zone/logos/kubernetes/kubernetes-icon.svg" alt="Kubernetes" width="48" height="48" /> <img src="https://www.vectorlogo.zone/logos/amazon_aws/amazon_aws-icon.svg" alt="AWS" width="48" height="48" /> <img src="https://www.vectorlogo.zone/logos/google_cloud/google_cloud-icon.svg" alt="Google Cloud" width="48" height="48" /> <img src="https://www.vectorlogo.zone/logos/microsoft_azure/microsoft_azure-icon.svg" alt="Azure" width="48" height="48" /> <img src="https://www.vectorlogo.zone/logos/jenkins/jenkins-icon.svg" alt="Jenkins" width="48" height="48" /></p>
 
-<div align="center">
+> ## Tools
+<p align="center"><img src="https://www.vectorlogo.zone/logos/git-scm/git-scm-icon.svg" alt="Git" width="48" height="48" /> <img src="https://www.vectorlogo.zone/logos/visualstudio_code/visualstudio_code-icon.svg" alt="VS Code" width="48" height="48" /></p>
 
-<img src="https://skillicons.dev/icons?i=html,css,js,git,github,vscode&theme=dark" alt="HTML, CSS, JavaScript, Git, GitHub and VS Code" />
-
-<br/><br/>
-
-<em>Tools I want to get to know.</em>
-
-</div>
-
----
-
-## 03. me while coding
-
-<div align="center">
-
-<img src="assets/rock-coding.gif" alt="Man headbanging while typing" height="220" />
-<img src="assets/cat-coding.gif" alt="Cat typing on a laptop" height="220" />
-
-</div>
-
----
-
-## 04. currently building
-
-<div align="center">
-
-<img src="https://img.shields.io/badge/STATUS-LEARNING-A66CCD?style=for-the-badge&labelColor=07050C" alt="Status: learning" />
-
-<br/><br/>
-
-<em>My first projects are coming soon ✨</em>
-
-<img src="https://capsule-render.vercel.app/api?type=waving&height=110&section=footer&color=0:07050C,50:3D0F3F,100:C59BFF" width="100%" alt="Footer" />
-
-</div>
+<p align="center"><sub>AYOUTA · <a href="https://www.gitskins.com/readme-generator?template=community-data-science-5h56">Data Science</a> template by <a href="https://www.gitskins.com/creators/Jyotirmay-ai">@Jyotirmay-ai</a> · generated with <a href="https://www.gitskins.com">GitSkins</a></sub></p>
