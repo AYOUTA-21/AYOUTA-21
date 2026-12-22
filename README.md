@@ -1,58 +1,34 @@
-<!-- GitAscii cyberpunk template -->
-<div align="center">
-  <img src="https://gitascii.com/api/YOUR_USERNAME?theme=cyberpunk" alt="GitHub Profile Card" />
-</div>
-
-<br/>
-
-```text
-> SYSTEM.INIT() ... [OK]
-> LOADING USER_PROFILE: "BRAHIMI AYA"
-> ROLE: Information Systems & Technology Engineer
-> STATUS: ONLINE // BUILDING & LEARNING
-```
-
-### `// ABOUT_ME`
-
-```yaml
-name: "Brahimi Aya"
-title: "Information Systems & Technology Engineer"
-stack: ["HTML", "CSS", "JavaScript", "MySQL"]
-focus: ["Web Development", "Database Design", "Information Systems"]
-status: "Open to collaborations and new challenges"
-```
-
-### `// TECH_STACK`
-
-<p align="left">
-  <img src="https://img.shields.io/badge/HTML5-000000?style=for-the-badge&logo=html5&logoColor=00ffcc" />
-  <img src="https://img.shields.io/badge/CSS3-000000?style=for-the-badge&logo=css3&logoColor=ff007f" />
-  <img src="https://img.shields.io/badge/JavaScript-000000?style=for-the-badge&logo=javascript&logoColor=00ffcc" />
-  <img src="https://img.shields.io/badge/MySQL-000000?style=for-the-badge&logo=mysql&logoColor=ff007f" />
+<h1 align="center">Hey <img src="https://raw.githubusercontent.com/SP-XD/SP-XD/refs/heads/main/images/Developer.gif" height="30px" width="30px"> I'm AYOUTA</h1>
+ 
+<img src="https://i.pinimg.com/originals/42/b4/22/42b4229a9ec3145edaa895b2415dd720.gif" alt="Banner" width="100%" />
+ 
+##  About Me
+-  <em>I'm a Computer Science student, learning step by step and building my skills.</em>
+ 
+## GitHub Stats & Trophies
+<p align="center">
+  <img src="https://streak-stats.demolab.com/?user=ayouta-21&theme=nightowl&hide_border=true" alt="GitHub streak" />
 </p>
-
-### `// FEATURED_PROJECTS`
-
-| Project | Description | Stack |
-| :--- | :--- | :--- |
-| **[Project One](https://github.com/YOUR_USERNAME/project-one)** | Short one-line description of what it does. | `HTML` `CSS` `JavaScript` |
-| **[Project Two](https://github.com/YOUR_USERNAME/project-two)** | Short one-line description of what it does. | `JavaScript` `MySQL` |
-
-### `// CONNECT`
-
-<p align="left">
-  <a href="https://github.com/YOUR_USERNAME">
-    <img src="https://img.shields.io/badge/GitHub-000000?style=for-the-badge&logo=github&logoColor=00ffcc" />
-  </a>
-  <a href="https://linkedin.com/in/YOUR_PROFILE">
-    <img src="https://img.shields.io/badge/LinkedIn-000000?style=for-the-badge&logo=linkedin&logoColor=ff007f" />
-  </a>
-  <a href="mailto:you@example.com">
-    <img src="https://img.shields.io/badge/Email-000000?style=for-the-badge&logo=gmail&logoColor=00ffcc" />
-  </a>
+<p align="center">
+  <img src="https://www.gitskins.com/api/section/stats?username=ayouta-21&theme=github-dark&mode=dark" alt="GitHub stats" />
 </p>
-
----
-<div align="center">
-  <code>// END_OF_TRANSMISSION //</code>
-</div>
+<p align="center">
+  <img height="280em" src="https://www.gitskins.com/api/section/heatmap?username=ayouta-21&theme=github-dark&mode=dark" alt="Activity graph" />
+</p>
+ 
+## Languages & Tools
+ 
+> ## Programming Languages
+<p align="center"><img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/javascript/javascript-original.svg" alt="JavaScript" width="48" height="48" /></p>
+ 
+> ## Frontend
+<p align="center"><img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/html5/html5-original.svg" alt="HTML5" width="48" height="48" /> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/css3/css3-original.svg" alt="CSS3" width="48" height="48" /></p>
+ 
+> ## Backend
+<p align="center"><img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/nodejs/nodejs-original.svg" alt="Node.js" width="48" height="48" /> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/express/express-original.svg" alt="Express.js" width="48" height="48" /></p>
+ 
+> ## Database
+<p align="center"><img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/mysql/mysql-original.svg" alt="MySQL" width="48" height="48" /></p>
+ 
+<p align="center"><sub>AYOUTA · <a href="https://www.gitskins.com/readme-generator?template=community-data-science-5h56">Data Science</a> template by <a href="https://www.gitskins.com/creators/Jyotirmay-ai">@Jyotirmay-ai</a> · generated with <a href="https://www.gitskins.com">GitSkins</a></sub></p>
+ 
