@@ -16,13 +16,8 @@
 ## 🌸 About Me
 
 - 🎓 I study Computer Science
-- 🌱 I'm currently learning **[add a language or topic]**
-- 🔭 I'm working on **[add a project]**
-- 📫 Reach me at **[add your email or LinkedIn]**
-
-## 🛠️ Tools I Use
-
-**[list your languages and tools]**
+- 🌱 I'm just starting out and learning step by step
+- ✨ My projects will appear here soon
 
 ## ⚡ Me While Coding
 
