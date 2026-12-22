@@ -1,36 +1,32 @@
-<p align="center"><img src="https://i.giphy.com/RThN0hOS2GO4M.gif" /></p>
+<p align="center">
+  <img src="https://i.giphy.com/RThN0hOS2GO4M.gif" alt="Welcome banner">
+</p>
 
+<h1 align="center">
+  Hi there <img src="https://user-images.githubusercontent.com/42378118/110234147-e3259600-7f4e-11eb-95be-0c4047144dea.gif" width="30" alt="waving hand">
+  I'm Brahimi Aya
+</h1>
 
-<h2 align="left">
- <abc>
-  <br>Hi there! <img src="https://user-images.githubusercontent.com/42378118/110234147-e3259600-7f4e-11eb-95be-0c4047144dea.gif" width="30"><br>
-  <br> I'm <b>Brahimi Aya</b>, a Computer Science Student 💻<br>
-  <br>
-  <img src="https://github.com/user-attachments/assets/37c31f66-1a3b-43e7-940f-ce45a93d1426" alt="Coding Girl" width="500">
- </abc>
-</h2>
+<p align="center"><b>Computer Science Student 💻</b></p>
 
+<p align="center">
+  <img src="https://github.com/user-attachments/assets/37c31f66-1a3b-43e7-940f-ce45a93d1426" alt="Coding girl" width="450">
+</p>
 
-<h2 align="left">
-## About Me</h2>
+## 🌸 About Me
 
-Not there yet.
-Working on it.
+- 🎓 I study Computer Science
+- 🌱 I'm currently learning **[add a language or topic]**
+- 🔭 I'm working on **[add a project]**
+- 📫 Reach me at **[add your email or LinkedIn]**
 
+## 🛠️ Tools I Use
 
-<h2 align="left">
-## say hi </h2>
+**[list your languages and tools]**
 
-If you want to collaborate on a project, ask me about something I've built, or just talk tech, message me on Instagram or send me an email.
+## ⚡ Me While Coding
 
-<p align="left">
-  <a href="https://github.com/AYOUTA-21">
-    <img src="https://img.shields.io/badge/GitHub-181717?style=flat-square&logo=github&logoColor=white" alt="GitHub" />
-  </a>
-  <a href="https://instagram.com/brahimi5466">
-    <img src="https://img.shields.io/badge/Instagram-E4405F?style=flat-square&logo=instagram&logoColor=white" alt="Instagram" />
-  </a>
-  <a href="mailto:na_brahimi@esi.dz">
-    <img src="https://img.shields.io/badge/Email-EA4335?style=flat-square&logo=gmail&logoColor=white" alt="Email" />
-  </a>
+<p align="center">
+  <img src="assets/rock-coding.gif" alt="Man headbanging while typing" height="220">
+  <img src="assets/cat-coding.gif" alt="Cat typing on a laptop" height="220">
 </p>
