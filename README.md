@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="./profile (4).svg" width="860" alt="Profile card" />
+  <img src="./profile (3).svg" width="860" alt="Profile card" />
 </p>
 
 <p align="center">
